@@ -1,0 +1,87 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f4f6f8, #16191d);
+  --panel: light-dark(#fff, #20252b);
+  --text: light-dark(#1b2229, #e6eaee);
+  --muted: light-dark(#56626e, #a3afba);
+  --line: light-dark(#d9dfe5, #353c44);
+  --accent: light-dark(#0b63b5, #6cb2f5);
+  --ok: light-dark(#1c7a41, #63cf8c);
+  --warn: light-dark(#8f5600, #f0b45a);
+  --bad: light-dark(#b3261e, #ff8f86);
+}
+/* Cockpit 用這個 class 切換深色，不一定跟著系統。 */
+:root.pf-v6-theme-dark, :root.pf-v5-theme-dark { color-scheme: dark; }
+:root[data-theme="light"] { color-scheme: light; }
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.6 system-ui, "Noto Sans CJK TC", sans-serif; }
+main { max-width: 52rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+h1 { font-size: 1.5rem; margin: 0; }
+h2 { font-size: 1.05rem; margin: 0 0 .5rem; }
+section { margin-top: 1.75rem; }
+p { margin: 0 0 .75rem; }
+[hidden] { display: none !important; }
+
+.rows { list-style: none; margin: 0; padding: 0; background: var(--panel); border: 1px solid var(--line); border-radius: .5rem; }
+.rows li { display: grid; grid-template-columns: 6rem 4rem 1fr; gap: 0 .75rem; padding: .7rem 1rem; }
+.rows li + li { border-top: 1px solid var(--line); }
+.rows .name { font-weight: 600; }
+.rows .detail { grid-column: 3; color: var(--muted); font-size: .9rem; overflow-wrap: anywhere; }
+.ok { color: var(--ok); } .warn { color: var(--warn); } .bad { color: var(--bad); } .unknown { color: var(--muted); }
+#deployments li { grid-template-columns: 6rem 1fr; }
+#deployments .detail { grid-column: 2; }
+
+.actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+button { font: inherit; padding: .4rem .9rem; border-radius: .4rem; border: 1px solid var(--line); background: var(--panel); color: var(--accent); cursor: pointer; }
+button:hover { border-color: currentColor; }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+button:disabled { color: var(--muted); cursor: default; border-color: var(--line); }
+button.danger { color: var(--bad); }
+
+#message { margin-top: 1rem; padding: .7rem 1rem; background: var(--panel); border: 1px solid var(--line); border-radius: .5rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+#message.bad { border-color: var(--bad); }
+#report { margin-top: 1rem; }
+code, pre { font: .875rem/1.5 ui-monospace, "Noto Sans Mono CJK TC", monospace; }
+pre { background: var(--panel); border: 1px solid var(--line); border-radius: .4rem; padding: .5rem .75rem; }
+pre { max-height: 30rem; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+summary { cursor: pointer; margin: .75rem 0; color: var(--accent); }
+dialog { max-width: 28rem; border: 1px solid var(--line); border-radius: .6rem; background: var(--panel); color: var(--text); padding: 1.25rem; }
+#confirm-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+dialog::backdrop { background: rgb(0 0 0 / .5); }
+dialog .actions { justify-content: flex-end; }
+
+.note { color: var(--muted); font-size: .9rem; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+textarea { width: 100%; resize: vertical; }
+textarea, select { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: .4rem; padding: .5rem .75rem; }
+select { padding: .4rem; }
+textarea:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+button.primary:not(:disabled) { background: var(--accent); border-color: var(--accent); color: light-dark(#fff, #10151a); }
+.pick { margin-left: auto; color: var(--muted); }
+
+.chat { max-height: 60vh; overflow: auto; margin-bottom: .75rem; padding: 1rem; background: var(--panel); border: 1px solid var(--line); border-radius: .5rem; }
+.chat .asked { width: fit-content; max-width: 85%; margin: 0 0 1rem auto; padding: .5rem .85rem; background: var(--bg); border-radius: .6rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.chat .answer + .asked { margin-top: 1.5rem; }
+.answer { overflow-wrap: anywhere; }
+.answer h3 { font-size: 1rem; margin: 1rem 0 .4rem; }
+.answer ul, .answer ol { margin: 0 0 .75rem; padding-left: 1.5rem; }
+.answer p code, .answer li code { background: var(--bg); padding: .1rem .3rem; border-radius: .25rem; }
+.answer pre { margin: 0 0 .75rem; background: var(--bg); }
+.steps { color: var(--muted); font-size: .9rem; }
+.steps summary { margin: 0 0 .5rem; color: inherit; }
+.steps code { display: block; margin-bottom: .25rem; }
+
+/* 要執行的指令不能藏在捲軸裡。 */
+.fix { margin: 1rem 0; padding: .85rem 1rem; border: 1px solid var(--accent); border-radius: .5rem; }
+.fix h3 { margin-top: 0; }
+.fix pre { max-height: none; }
+.fix p { margin-bottom: .4rem; white-space: pre-wrap; }
+.fix .check { font-weight: 600; }
+.fix pre.output { max-height: 15rem; margin: .5rem 0 0; }
+
+@media (max-width: 32rem) {
+  .rows li { grid-template-columns: 5rem 1fr; }
+  .rows .text, .rows .detail, #deployments .detail { grid-column: 1 / -1; }
+}

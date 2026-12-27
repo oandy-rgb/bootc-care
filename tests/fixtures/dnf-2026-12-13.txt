@@ -1,0 +1,296 @@
+ gcc                                                           x86_64 0:16.2.1-3.fc45           @System    121.8 MiB
+ htop                                                          x86_64 0:3.5.3-1.fc45            @System    520.8 KiB
+ python3                                                       x86_64 0:3.15.2-1.fc45           @System     28.7 KiB
+ rclone                                                        x86_64 0:1.75.2-2.fc45           @System    115.2 MiB
+ restic                                                        x86_64 0:0.19.1-1.fc45           @System     44.6 MiB
+ plasma-setup                                                  x86_64 0:6.8.4-2.fc45            updates      1.5 MiB
+   replacing plasma-setup                                      x86_64 0:6.8.4-100.aurora        <unknown>    1.5 MiB
+ aurorae                                                       x86_64 0:6.8.4-2.fc45            updates    735.1 KiB
+   replacing aurorae                                           x86_64 0:6.8.4-1.fc45            <unknown>  706.4 KiB
+ bluedevil                                                     x86_64 0:6.8.4-2.fc45            updates      2.8 MiB
+   replacing bluedevil                                         x86_64 0:6.8.4-1.fc45            <unknown>    2.7 MiB
+ dolphin                                                       x86_64 0:26.12.0-1.fc45          updates     16.4 MiB
+   replacing dolphin                                           x86_64 0:26.08.3-1.fc45          <unknown>   14.0 MiB
+ dolphin-libs                                                  x86_64 0:26.12.0-1.fc45          updates      2.6 MiB
+   replacing dolphin-libs                                      x86_64 0:26.08.3-1.fc45          <unknown>    2.4 MiB
+ gstreamer1-plugins-good                                       x86_64 0:1.28.9-2.fc45           updates      7.5 MiB
+   replacing gstreamer1-plugins-good                           x86_64 0:1.28.9-1.fc45           <unknown>    7.5 MiB
+ gstreamer1-plugins-good-qt6                                   x86_64 0:1.28.9-2.fc45           updates    232.1 KiB
+   replacing gstreamer1-plugins-good-qt6                       x86_64 0:1.28.9-1.fc45           <unknown>  236.2 KiB
+ kate                                                          x86_64 0:26.12.0-1.fc45          updates     19.5 MiB
+   replacing kate                                              x86_64 0:26.08.3-1.fc45          <unknown>   17.7 MiB
+ kate-libs                                                     x86_64 0:26.12.0-1.fc45          updates      2.1 MiB
+   replacing kate-libs                                         x86_64 0:26.08.3-1.fc45          <unknown>    2.0 MiB
+ kate-plugins                                                  x86_64 0:26.12.0-1.fc45          updates     13.8 MiB
+   replacing kate-plugins                                      x86_64 0:26.08.3-1.fc45          <unknown>   13.6 MiB
+ kcm-plasma-keyboard                                           x86_64 1:6.8.4-2.fc45            updates    175.7 KiB
+   replacing kcm-plasma-keyboard                               x86_64 1:6.8.4-1.fc45            <unknown>  175.7 KiB
+ kcm-plasmalogin                                               x86_64 0:6.8.4-2.fc45            updates    519.7 KiB
+   replacing kcm-plasmalogin                                   x86_64 0:6.8.4-1.fc45            <unknown>  523.8 KiB
+ kde-cli-tools                                                 x86_64 0:6.8.4-2.fc45            updates      3.3 MiB
+   replacing kde-cli-tools                                     x86_64 0:6.8.4-1.fc45            <unknown>    3.3 MiB
+ kde-connect                                                   x86_64 0:26.12.0-1.fc45          updates      4.9 MiB
+   replacing kde-connect                                       x86_64 0:26.08.3-1.fc45          <unknown>    4.6 MiB
+ kde-connect-libs                                              x86_64 0:26.12.0-1.fc45          updates      3.0 MiB
+   replacing kde-connect-libs                                  x86_64 0:26.08.3-1.fc45          <unknown>    2.9 MiB
+ kdeconnectd                                                   x86_64 0:26.12.0-1.fc45          updates     43.7 KiB
+   replacing kdeconnectd                                       x86_64 0:26.08.3-1.fc45          <unknown>   63.7 KiB
+ kdeplasma-addons                                              x86_64 0:6.8.4-2.fc45            updates     15.9 MiB
+   replacing kdeplasma-addons                                  x86_64 0:6.8.4-1.fc45            <unknown>   15.1 MiB
+ kdesu                                                         x86_64 1:6.8.4-2.fc45            updates    512.7 KiB
+   replacing kdesu                                             x86_64 1:6.8.4-1.fc45            <unknown>  514.8 KiB
+ kf6-bluez-qt                                                  x86_64 0:6.33.0-2.fc45           updates      1.3 MiB
+   replacing kf6-bluez-qt                                      x86_64 0:6.32.0-1.fc45           <unknown>    1.3 MiB
+ kf6-filesystem                                                x86_64 0:6.33.0-1.fc45           updates      1.5 KiB
+   replacing kf6-filesystem                                    x86_64 0:6.32.0-1.fc45           <unknown>    1.5 KiB
+ kf6-kcmutils                                                  x86_64 0:6.33.0-2.fc45           updates      1.3 MiB
+   replacing kf6-kcmutils                                      x86_64 0:6.32.0-1.fc45           <unknown>    1.2 MiB
+ kf6-kcolorscheme                                              x86_64 0:6.33.0-2.fc45           updates    244.8 KiB
+   replacing kf6-kcolorscheme                                  x86_64 0:6.32.0-1.fc45           <unknown>  240.6 KiB
+ kf6-kconfigwidgets                                            x86_64 0:6.33.0-2.fc45           updates      1.4 MiB
+   replacing kf6-kconfigwidgets                                x86_64 0:6.32.0-1.fc45           <unknown>    1.4 MiB
+ kf6-kdbusaddons                                               x86_64 0:6.33.0-2.fc45           updates    276.6 KiB
+   replacing kf6-kdbusaddons                                   x86_64 0:6.32.0-1.fc45           <unknown>  285.0 KiB
+ kf6-kdeclarative                                              x86_64 0:6.33.0-2.fc45           updates    969.6 KiB
+   replacing kf6-kdeclarative                                  x86_64 0:6.32.0-1.fc45           <unknown>  901.3 KiB
+ kf6-kglobalaccel                                              x86_64 0:6.33.0-2.fc45           updates    313.9 KiB
+   replacing kf6-kglobalaccel                                  x86_64 0:6.32.0-1.fc45           <unknown>  308.9 KiB
+ kf6-kguiaddons                                                x86_64 0:6.33.0-2.fc45           updates    662.0 KiB
+   replacing kf6-kguiaddons                                    x86_64 0:6.32.0-1.fc45           <unknown>  642.8 KiB
+ kf6-kiconthemes                                               x86_64 0:6.33.0-2.fc45           updates    688.0 KiB
+   replacing kf6-kiconthemes                                   x86_64 0:6.32.0-1.fc45           <unknown>  670.1 KiB
+ kf6-kio-core                                                  x86_64 0:6.33.0-2.fc45           updates      2.6 MiB
+   replacing kf6-kio-core                                      x86_64 0:6.32.0-1.fc45           <unknown>    2.5 MiB
+ kf6-kio-core-libs                                             x86_64 0:6.33.0-2.fc45           updates      1.7 MiB
+   replacing kf6-kio-core-libs                                 x86_64 0:6.32.0-1.fc45           <unknown>    1.7 MiB
+ kf6-kio-doc                                                   noarch 0:6.33.0-2.fc45           updates     12.4 MiB
+   replacing kf6-kio-doc                                       noarch 0:6.32.0-1.fc45           <unknown>   12.2 MiB
+ kf6-kio-file-widgets                                          x86_64 0:6.33.0-2.fc45           updates      1.2 MiB
+   replacing kf6-kio-file-widgets                              x86_64 0:6.32.0-1.fc45           <unknown>    1.2 MiB
+ kf6-kio-gui                                                   x86_64 0:6.33.0-2.fc45           updates    597.6 KiB
+   replacing kf6-kio-gui                                       x86_64 0:6.32.0-1.fc45           <unknown>  593.7 KiB
+ kf6-kio-widgets                                               x86_64 0:6.33.0-2.fc45           updates    246.0 KiB
+   replacing kf6-kio-widgets                                   x86_64 0:6.32.0-1.fc45           <unknown>  246.0 KiB
+ kf6-kio-widgets-libs                                          x86_64 0:6.33.0-2.fc45           updates      1.3 MiB
+   replacing kf6-kio-widgets-libs                              x86_64 0:6.32.0-1.fc45           <unknown>    1.3 MiB
+ kf6-kirigami                                                  x86_64 0:6.33.0-2.fc45           updates      7.3 MiB
+   replacing kf6-kirigami                                      x86_64 0:6.32.0-1.fc45           <unknown>    6.2 MiB
+ kf6-kirigami-addons                                           x86_64 0:1.16.1-2.fc45           updates      9.4 MiB
+   replacing kf6-kirigami-addons                               x86_64 0:1.15.0-2.fc45           <unknown>    7.6 MiB
+ kf6-kjobwidgets                                               x86_64 0:6.33.0-2.fc45           updates    597.8 KiB
+   replacing kf6-kjobwidgets                                   x86_64 0:6.32.0-1.fc45           <unknown>  595.4 KiB
+ kf6-knewstuff                                                 x86_64 0:6.33.0-2.fc45           updates      3.3 MiB
+   replacing kf6-knewstuff                                     x86_64 0:6.32.0-1.fc45           <unknown>    3.2 MiB
+ kf6-kquickcharts                                              x86_64 0:6.33.0-2.fc45           updates    806.6 KiB
+   replacing kf6-kquickcharts                                  x86_64 0:6.32.0-1.fc45           <unknown>  767.1 KiB
+ kf6-kwindowsystem                                             x86_64 0:6.33.0-2.fc45           updates    759.5 KiB
+   replacing kf6-kwindowsystem                                 x86_64 0:6.32.0-1.fc45           <unknown>  740.0 KiB
+ kf6-kxmlgui                                                   x86_64 0:6.33.0-2.fc45           updates      3.3 MiB
+   replacing kf6-kxmlgui                                       x86_64 0:6.32.0-1.fc45           <unknown>    3.3 MiB
+ kf6-purpose                                                   x86_64 0:6.33.0-2.fc45           updates      2.4 MiB
+   replacing kf6-purpose                                       x86_64 0:6.32.0-1.fc45           <unknown>    2.3 MiB
+ kf6-qqc2-desktop-style                                        x86_64 0:6.33.0-2.fc45           updates      4.4 MiB
+   replacing kf6-qqc2-desktop-style                            x86_64 0:6.32.0-1.fc45           <unknown>    3.2 MiB
+ kinfocenter                                                   x86_64 0:6.8.4-2.fc45            updates      3.5 MiB
+   replacing kinfocenter                                       x86_64 0:6.8.4-1.fc45            <unknown>    3.5 MiB
+ kquickimageeditor-qt6                                         x86_64 0:0.7.0-3.fc45            updates      2.5 MiB
+   replacing kquickimageeditor-qt6                             x86_64 0:0.7.0-2.fc45            <unknown>    2.4 MiB
+ kscreen                                                       x86_64 1:6.8.4-2.fc45            updates      3.8 MiB
+   replacing kscreen                                           x86_64 1:6.8.4-1.fc45            <unknown>    3.7 MiB
+ kwayland                                                      x86_64 0:6.8.4-2.fc45            updates      1.0 MiB
+   replacing kwayland                                          x86_64 0:6.8.4-1.fc45            <unknown>  998.6 KiB
+ kwin                                                          x86_64 0:6.8.4-2.fc45            updates      1.5 MiB
+   replacing kwin                                              x86_64 0:6.8.4-1.fc45            <unknown>    1.5 MiB
+ kwin-common                                                   x86_64 0:6.8.4-2.fc45            updates     13.6 MiB
+   replacing kwin-common                                       x86_64 0:6.8.4-1.fc45            <unknown>   13.6 MiB
+ kwin-libs                                                     x86_64 0:6.8.4-2.fc45            updates      9.9 MiB
+   replacing kwin-libs                                         x86_64 0:6.8.4-1.fc45            <unknown>    9.9 MiB
+ kwrite                                                        x86_64 0:26.12.0-1.fc45          updates      3.4 MiB
+   replacing kwrite                                            x86_64 0:26.08.3-1.fc45          <unknown>    3.2 MiB
+ layer-shell-qt                                                x86_64 0:6.8.4-2.fc45            updates    221.1 KiB
+   replacing layer-shell-qt                                    x86_64 0:6.8.4-1.fc45            <unknown>  217.4 KiB
+ libksysguard                                                  x86_64 0:6.8.4-2.fc45            updates      3.6 MiB
+   replacing libksysguard                                      x86_64 0:6.8.4-1.fc45            <unknown>    3.5 MiB
+ libksysguard-common                                           x86_64 0:6.8.4-2.fc45            updates    128.7 KiB
+   replacing libksysguard-common                               x86_64 0:6.8.4-1.fc45            <unknown>  128.7 KiB
+ libkworkspace6                                                x86_64 0:6.8.4-2.fc45            updates    314.2 KiB
+   replacing libkworkspace6                                    x86_64 0:6.8.4-1.fc45            <unknown>  314.1 KiB
+ libplasma                                                     x86_64 0:6.8.4-2.fc45            updates      8.1 MiB
+   replacing libplasma                                         x86_64 0:6.8.4-1.fc45            <unknown>    6.8 MiB
+ plasma-desktop                                                x86_64 0:6.8.4-2.fc45            updates     35.3 MiB
+   replacing plasma-desktop                                    x86_64 0:6.8.4-1.fc45            <unknown>   34.1 MiB
+ plasma-drkonqi                                                x86_64 0:6.8.4-2.fc45            updates      4.3 MiB
+   replacing plasma-drkonqi                                    x86_64 0:6.8.4-1.fc45            <unknown>    4.2 MiB
+ plasma-integration                                            x86_64 0:6.8.4-2.fc45            updates    589.1 KiB
+   replacing plasma-integration                                x86_64 0:6.8.4-1.fc45            <unknown>  588.9 KiB
+ plasma-keyboard                                               x86_64 1:6.8.4-2.fc45            updates      1.8 MiB
+   replacing plasma-keyboard                                   x86_64 1:6.8.4-1.fc45            <unknown>    1.6 MiB
+ plasma-login-manager                                          x86_64 0:6.8.4-2.fc45            updates      1.5 MiB
+   replacing plasma-login-manager                              x86_64 0:6.8.4-1.fc45            <unknown>    1.4 MiB
+ plasma-lookandfeel-fedora                                     noarch 0:6.8.4-2.fc45            updates    963.2 KiB
+   replacing plasma-lookandfeel-fedora                         noarch 0:6.8.4-1.fc45            <unknown>  963.2 KiB
+ plasma-milou                                                  x86_64 0:6.8.4-2.fc45            updates    631.2 KiB
+   replacing plasma-milou                                      x86_64 0:6.8.4-1.fc45            <unknown>  548.0 KiB
+ plasma-nm                                                     x86_64 0:6.8.4-2.fc45            updates      8.9 MiB
+   replacing plasma-nm                                         x86_64 0:6.8.4-1.fc45            <unknown>    8.8 MiB
+ plasma-nm-openconnect                                         x86_64 0:6.8.4-2.fc45            updates      1.9 MiB
+   replacing plasma-nm-openconnect                             x86_64 0:6.8.4-1.fc45            <unknown>    1.9 MiB
+ plasma-nm-openvpn                                             x86_64 0:6.8.4-2.fc45            updates      1.2 MiB
+   replacing plasma-nm-openvpn                                 x86_64 0:6.8.4-1.fc45            <unknown>    1.2 MiB
+ plasma-oxygen                                                 x86_64 0:6.8.4-2.fc45            updates     32.0 MiB
+   replacing plasma-oxygen                                     x86_64 0:6.8.4-1.fc45            <unknown>   32.0 MiB
+ plasma-oxygen-qt6                                             x86_64 0:6.8.4-2.fc45            updates      1.3 MiB
+   replacing plasma-oxygen-qt6                                 x86_64 0:6.8.4-1.fc45            <unknown>    1.3 MiB
+ plasma-pa                                                     x86_64 0:6.8.4-2.fc45            updates      2.6 MiB
+   replacing plasma-pa                                         x86_64 0:6.8.4-1.fc45            <unknown>    2.5 MiB
+ plasma-print-manager                                          x86_64 0:6.8.4-3.fc45            updates      2.3 MiB
+   replacing plasma-print-manager                              x86_64 0:6.8.4-1.fc45            <unknown>    2.3 MiB
+ plasma-print-manager-libs                                     x86_64 0:6.8.4-3.fc45            updates    841.2 KiB
+   replacing plasma-print-manager-libs                         x86_64 0:6.8.4-1.fc45            <unknown>  800.4 KiB
+ plasma-systemmonitor                                          x86_64 0:6.8.4-2.fc45            updates      3.1 MiB
+   replacing plasma-systemmonitor                              x86_64 0:6.8.4-1.fc45            <unknown>    3.0 MiB
+ plasma-systemsettings                                         x86_64 0:6.8.4-2.fc45            updates      1.4 MiB
+   replacing plasma-systemsettings                             x86_64 0:6.8.4-1.fc45            <unknown>    1.3 MiB
+ plasma-union                                                  x86_64 0:6.8.4-2.fc45            updates      5.2 MiB
+   replacing plasma-union                                      x86_64 0:6.8.4-1.fc45            <unknown>    4.5 MiB
+ plasma-wallpapers-dynamic                                     x86_64 0:5.0.1-6.fc45            updates    375.6 KiB
+   replacing plasma-wallpapers-dynamic                         x86_64 0:5.0.1-5.fc45            <unknown>  379.5 KiB
+ plasma-wallpapers-dynamic-builder                             x86_64 0:5.0.1-6.fc45            updates     64.5 KiB
+   replacing plasma-wallpapers-dynamic-builder                 x86_64 0:5.0.1-5.fc45            <unknown>   60.4 KiB
+ plasma-wallpapers-dynamic-builder-bash-completion             noarch 0:5.0.1-6.fc45            updates    631.0   B
+   replacing plasma-wallpapers-dynamic-builder-bash-completion noarch 0:5.0.1-5.fc45            <unknown>  631.0   B
+ plasma-wallpapers-dynamic-builder-fish-completion             noarch 0:5.0.1-6.fc45            updates    718.0   B
+   replacing plasma-wallpapers-dynamic-builder-fish-completion noarch 0:5.0.1-5.fc45            <unknown>  718.0   B
+ plasma-wallpapers-dynamic-builder-zsh-completion              noarch 0:5.0.1-6.fc45            updates    520.0   B
+   replacing plasma-wallpapers-dynamic-builder-zsh-completion  noarch 0:5.0.1-5.fc45            <unknown>  520.0   B
+ plasma-welcome                                                x86_64 0:6.8.4-2.fc45            updates      4.1 MiB
+   replacing plasma-welcome                                    x86_64 0:6.8.4-1.fc45            <unknown>    3.9 MiB
+ plasma-workspace                                              x86_64 0:6.8.4-2.fc45            updates     37.6 MiB
+   replacing plasma-workspace                                  x86_64 0:6.8.4-1.fc45            <unknown>   36.9 MiB
+ plasma-workspace-common                                       x86_64 0:6.8.4-2.fc45            updates    227.5 KiB
+   replacing plasma-workspace-common                           x86_64 0:6.8.4-1.fc45            <unknown>  227.5 KiB
+ plasma-workspace-libs                                         x86_64 0:6.8.4-2.fc45            updates     16.5 MiB
+   replacing plasma-workspace-libs                             x86_64 0:6.8.4-1.fc45            <unknown>   15.5 MiB
+ powerdevil                                                    x86_64 0:6.8.4-2.fc45            updates      7.1 MiB
+   replacing powerdevil                                        x86_64 0:6.8.4-1.fc45            <unknown>    6.9 MiB
+ qcoro-qt6                                                     x86_64 0:0.12.0-8.fc45           updates    525.3 KiB
+   replacing qcoro-qt6                                         x86_64 0:0.12.0-7.fc45           <unknown>  528.8 KiB
+ qqc2-breeze-style                                             x86_64 0:6.8.4-2.fc45            updates      4.0 MiB
+   replacing qqc2-breeze-style                                 x86_64 0:6.8.4-1.fc45            <unknown>    2.9 MiB
+ qt6-qt5compat                                                 x86_64 0:6.12.1-1.fc45           updates      2.3 MiB
+   replacing qt6-qt5compat                                     x86_64 0:6.11.2-1.fc45           <unknown>    2.1 MiB
+ qt6-qtbase                                                    x86_64 0:6.12.1-1.fc45           updates     14.2 MiB
+   replacing qt6-qtbase                                        x86_64 0:6.11.2-3.fc45           <unknown>   13.9 MiB
+ qt6-qtbase-common                                             noarch 0:6.12.1-1.fc45           updates     76.0   B
+   replacing qt6-qtbase-common                                 noarch 0:6.11.2-3.fc45           <unknown>   76.0   B
+ qt6-qtbase-gui                                                x86_64 0:6.12.1-1.fc45           updates     27.6 MiB
+   replacing qt6-qtbase-gui                                    x86_64 0:6.11.2-3.fc45           <unknown>   27.4 MiB
+ qt6-qtbase-mysql                                              x86_64 0:6.12.1-1.fc45           updates    119.1 KiB
+   replacing qt6-qtbase-mysql                                  x86_64 0:6.11.2-3.fc45           <unknown>  118.4 KiB
+ qt6-qtconnectivity                                            x86_64 0:6.12.1-1.fc45           updates      1.6 MiB
+   replacing qt6-qtconnectivity                                x86_64 0:6.11.2-1.fc45           <unknown>    1.6 MiB
+ qt6-qtdeclarative                                             x86_64 0:6.12.1-1.fc45           updates     69.3 MiB
+   replacing qt6-qtdeclarative                                 x86_64 0:6.11.2-3.fc45           <unknown>   59.3 MiB
+ qt6-qtgraphs                                                  x86_64 0:6.12.1-1.fc45           updates      4.1 MiB
+   replacing qt6-qtgraphs                                      x86_64 0:6.11.2-1.fc45           <unknown>    3.9 MiB
+ qt6-qtimageformats                                            x86_64 0:6.12.1-1.fc45           updates    385.9 KiB
+   replacing qt6-qtimageformats                                x86_64 0:6.11.2-1.fc45           <unknown>  435.4 KiB
+ qt6-qtlocation                                                x86_64 0:6.12.1-1.fc45           updates      2.9 MiB
+   replacing qt6-qtlocation                                    x86_64 0:6.11.2-1.fc45           <unknown>    2.9 MiB
+ qt6-qtmultimedia                                              x86_64 0:6.12.1-1.fc45           updates      4.7 MiB
+   replacing qt6-qtmultimedia                                  x86_64 0:6.11.2-2.fc45           <unknown>    4.4 MiB
+ qt6-qtpdf                                                     x86_64 0:6.140.0-2.fc45          updates     24.9 MiB
+   replacing qt6-qtpdf                                         x86_64 0:6.11.2-4.fc45           <unknown>   24.4 MiB
+ qt6-qtpositioning                                             x86_64 0:6.12.1-1.fc45           updates      1.6 MiB
+   replacing qt6-qtpositioning                                 x86_64 0:6.11.2-1.fc45           <unknown>    1.6 MiB
+ qt6-qtquick3d                                                 x86_64 0:6.12.1-1.fc45           updates     15.9 MiB
+   replacing qt6-qtquick3d                                     x86_64 0:6.11.2-1.fc45           <unknown>   15.6 MiB
+ qt6-qtquicktimeline                                           x86_64 0:6.12.1-1.fc45           updates    296.2 KiB
+   replacing qt6-qtquicktimeline                               x86_64 0:6.11.2-1.fc45           <unknown>  308.2 KiB
+ qt6-qtserialport                                              x86_64 0:6.12.1-1.fc45           updates    230.5 KiB
+   replacing qt6-qtserialport                                  x86_64 0:6.11.2-1.fc45           <unknown>  230.3 KiB
+ qt6-qtshadertools                                             x86_64 0:6.12.1-1.fc45           updates      7.2 MiB
+   replacing qt6-qtshadertools                                 x86_64 0:6.11.2-1.fc45           <unknown>    7.0 MiB
+ qt6-qtspeech                                                  x86_64 0:6.12.1-1.fc45           updates    376.3 KiB
+   replacing qt6-qtspeech                                      x86_64 0:6.11.2-1.fc45           <unknown>  375.9 KiB
+ qt6-qtspeech-flite                                            x86_64 0:6.12.1-1.fc45           updates    144.4 KiB
+   replacing qt6-qtspeech-flite                                x86_64 0:6.11.2-1.fc45           <unknown>  143.7 KiB
+ qt6-qtspeech-speechd                                          x86_64 0:6.12.1-1.fc45           updates     69.6 KiB
+   replacing qt6-qtspeech-speechd                              x86_64 0:6.11.2-1.fc45           <unknown>   68.9 KiB
+ qt6-qtsvg                                                     x86_64 0:6.12.1-1.fc45           updates    955.7 KiB
+   replacing qt6-qtsvg                                         x86_64 0:6.11.2-1.fc45           <unknown>  947.8 KiB
+ qt6-qttools                                                   x86_64 0:6.12.1-1.fc45           updates    940.9 KiB
+   replacing qt6-qttools                                       x86_64 0:6.11.2-2.fc45           <unknown>  921.0 KiB
+ qt6-qttools-common                                            noarch 0:6.12.1-1.fc45           updates      7.5 KiB
+   replacing qt6-qttools-common                                noarch 0:6.11.2-2.fc45           <unknown>    7.5 KiB
+ qt6-qtvirtualkeyboard                                         x86_64 0:6.12.1-1.fc45           updates      5.8 MiB
+   replacing qt6-qtvirtualkeyboard                             x86_64 0:6.11.2-1.fc45           <unknown>    5.6 MiB
+ qt6-qtwayland                                                 x86_64 0:6.12.1-1.fc45           updates      3.6 MiB
+   replacing qt6-qtwayland                                     x86_64 0:6.11.2-1.fc45           <unknown>    3.3 MiB
+ qt6-qtwebchannel                                              x86_64 0:6.12.1-1.fc45           updates    464.2 KiB
+   replacing qt6-qtwebchannel                                  x86_64 0:6.11.2-1.fc45           <unknown>  459.5 KiB
+ qt6-qtwebengine                                               x86_64 0:6.140.0-2.fc45          updates    277.9 MiB
+   replacing qt6-qtwebengine                                   x86_64 0:6.11.2-4.fc45           <unknown>  276.9 MiB
+ qt6-qtwebsockets                                              x86_64 0:6.12.1-1.fc45           updates    340.9 KiB
+   replacing qt6-qtwebsockets                                  x86_64 0:6.11.2-1.fc45           <unknown>  328.2 KiB
+ qt6-qtwebview                                                 x86_64 0:6.12.1-1.fc45           updates    284.9 KiB
+   replacing qt6-qtwebview                                     x86_64 0:6.11.2-1.fc45           <unknown>  288.7 KiB
+ spectacle                                                     x86_64 1:6.8.4-2.fc45            updates      7.0 MiB
+   replacing spectacle                                         x86_64 1:6.8.4-1.fc45            <unknown>    6.7 MiB
+ xdg-desktop-portal-kde                                        x86_64 0:6.8.4-2.fc45            updates      3.3 MiB
+   replacing xdg-desktop-portal-kde                            x86_64 0:6.8.4-1.fc45            <unknown>    3.1 MiB
+ age                                                           x86_64 0:1.3.2-1.fc45            updates     10.1 MiB
+ avr-binutils                                                  x86_64 1:2.45-8.fc45             updates     11.2 MiB
+ avr-gcc                                                       x86_64 1:15.3.0-1.fc45           updates    414.7 MiB
+ avr-libc                                                      noarch 0:2.2.1-6.fc45            fedora     107.3 MiB
+ chezmoi                                                       x86_64 0:2.73.0-1.fc45           updates     41.0 MiB
+ fcitx5                                                        x86_64 0:5.1.25-1.fc45           updates      4.9 MiB
+ fcitx5-autostart                                              noarch 0:5.1.25-1.fc45           updates      1.8 KiB
+ fcitx5-chewing                                                x86_64 0:5.1.13-1.fc45           fedora     184.2 KiB
+ fcitx5-configtool                                             x86_64 0:5.1.18-1.fc45           updates      1.0 MiB
+ fcitx5-gtk                                                    x86_64 0:5.1.8-1.fc45            updates     74.8 KiB
+ fcitx5-qt                                                     x86_64 0:5.1.17-2.fc45           updates     26.0 KiB
+ gh                                                            x86_64 0:2.104.0-1.fc45          updates     40.0 MiB
+ git                                                           x86_64 0:2.56.1-1.fc45           updates     57.7 KiB
+ nix                                                           x86_64 0:2.35.6-1.fc45           updates      0.0   B
+ nodejs                                                        x86_64 1:22.23.4-5.fc45          updates    142.1 KiB
+ wireshark                                                     x86_64 1:4.6.10-1.fc45           updates     15.5 MiB
+ bcg729                                                        x86_64 0:1.1.2-1.fc45            fedora     107.7 KiB
+ boost-context                                                 x86_64 0:1.90.0-13.fc45          fedora      12.3 KiB
+ boost-iostreams                                               x86_64 0:1.90.0-13.fc45          fedora      90.4 KiB
+ boost-random                                                  x86_64 0:1.90.0-13.fc45          fedora      29.4 KiB
+ boost-url                                                     x86_64 0:1.90.0-13.fc45          fedora     335.2 KiB
+ editline                                                      x86_64 0:1.17.1-17.fc45          fedora      47.2 KiB
+ fcitx5-data                                                   noarch 0:5.1.25-1.fc45           updates     11.1 MiB
+ fcitx5-gtk3                                                   x86_64 0:5.1.8-1.fc45            updates    116.6 KiB
+ fcitx5-gtk4                                                   x86_64 0:5.1.8-1.fc45            updates    116.6 KiB
+ fcitx5-libs                                                   x86_64 0:5.1.25-1.fc45           updates      1.9 MiB
+ fcitx5-qt-libfcitx5qt6widgets                                 x86_64 0:5.1.17-2.fc45           updates    107.3 KiB
+ fcitx5-qt-qt6gui                                              x86_64 0:5.1.17-2.fc45           updates    284.6 KiB
+ fcitx5-qt6                                                    x86_64 0:5.1.17-2.fc45           updates    757.8 KiB
+ gc                                                            x86_64 0:8.2.6-7.fc45            fedora     249.8 KiB
+ libcpuid                                                      x86_64 0:0.8.2-1.fc45            fedora     274.0 KiB
+ libgit2_1.9                                                   x86_64 0:1.9.7-3.fc45            fedora       1.4 MiB
+ libsmi                                                        x86_64 0:0.4.8-46.fc45           fedora      19.6 MiB
+ llhttp                                                        x86_64 0:9.4.4-1.fc45            updates     97.2 KiB
+ lowdown-libs                                                  x86_64 0:2.0.2-4.fc45            fedora     298.6 KiB
+ nix-core                                                      x86_64 0:2.35.6-1.fc45           updates      3.3 MiB
+ nix-filesystem                                                noarch 0:2.35.6-1.fc45           updates    164.0   B
+ nix-libs                                                      x86_64 0:2.35.6-1.fc45           updates     12.8 MiB
+ nix-system                                                    noarch 0:2.35.6-1.fc45           updates      1.1 KiB
+ nodejs-npm                                                    x86_64 2:10.9.9-1.22.23.4.5.fc45 updates     12.7 KiB
+ nodejs22                                                      x86_64 1:22.23.4-5.fc45          updates    300.9 KiB
+ nodejs22-libs                                                 x86_64 1:22.23.4-5.fc45          updates     79.2 MiB
+ perl-Error                                                    noarch 1:0.17030-4.fc45          fedora      76.8 KiB
+ perl-Git                                                      noarch 0:2.56.1-1.fc45           updates     64.4 KiB
+ perl-TermReadKey                                              x86_64 0:2.38-29.fc45            fedora      63.8 KiB
+ perl-lib                                                      x86_64 0:0.65-527.fc45           fedora       8.5 KiB
+ speexdsp                                                      x86_64 0:1.2.1-11.fc45           fedora     516.8 KiB
+ wireshark-cli                                                 x86_64 1:4.6.10-1.fc45           updates     93.8 MiB
+ xcb-imdkit                                                    x86_64 0:1.0.11-1.fc45           updates    560.2 KiB
+ busybox                                                       x86_64 1:1.38.0-1.fc45           updates      1.4 MiB
+ nix-daemon                                                    noarch 0:2.35.6-1.fc45           updates      8.1 KiB
+ nix-legacy                                                    noarch 0:2.35.6-1.fc45           updates    276.8 KiB
+ nodejs22-docs                                                 noarch 1:22.23.4-5.fc45          updates     49.8 MiB
+ nodejs22-full-i18n                                            x86_64 1:22.23.4-5.fc45          updates     31.6 MiB
+ nodejs22-npm                                                  noarch 2:10.9.9-1.22.23.4.5.fc45 updates      8.2 MiB

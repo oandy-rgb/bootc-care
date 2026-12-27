@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>系統健康</title>
+  <link rel="stylesheet" href="app.css">
+  <script src="../base1/cockpit.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>系統健康</h1>
+    <button id="refresh" type="button">重新整理</button>
+  </header>
+
+  <p id="message" role="status" hidden></p>
+
+  <section aria-labelledby="h-ask">
+    <h2 id="h-ask">問問看</h2>
+    <p class="note">問電腦的狀況，或這套工具怎麼用。AI 自己只能查詢；要修改時會先給你看指令，你同意才執行。問題和查到的內容會送到你登入的 Claude 或 Codex。</p>
+    <div id="chat" class="chat" role="log" aria-label="對話" hidden></div>
+    <form id="ask">
+      <label for="question" class="sr">你的問題</label>
+      <textarea id="question" rows="2" placeholder="例如：為什麼備份失敗？" required></textarea>
+      <div class="actions">
+        <button id="send" type="submit" class="primary">送出</button>
+        <button id="stop" type="button" hidden>停止</button>
+        <button id="fresh" type="button" hidden>開新對話</button>
+        <label class="pick">用 <select id="agent">
+          <option value="">自動選擇</option><option value="claude">Claude</option><option value="codex">Codex</option>
+        </select></label>
+      </div>
+    </form>
+  </section>
+
+  <section aria-labelledby="h-status">
+    <h2 id="h-status">狀態</h2>
+    <ul id="items" class="rows"><li>讀取中…</li></ul>
+  </section>
+
+  <section aria-labelledby="h-versions">
+    <h2 id="h-versions">系統版本</h2>
+    <ul id="deployments" class="rows"></ul>
+    <div class="actions">
+      <button id="upgrade" type="button">下載更新</button>
+      <button id="rollback" type="button" class="danger">退回上一版</button>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-diagnose">
+    <h2 id="h-diagnose">系統壞掉時</h2>
+    <p>比較新舊兩版，把差異和錯誤整理成報告。只讀取系統，不會修改。</p>
+    <div class="actions"><button id="collect" type="button">收集故障證據</button></div>
+    <div id="report" hidden>
+      <p>報告在 <code id="report-path"></code>。先看過沒有私人資料，再交給 AI。</p>
+      <details><summary>看報告</summary><pre id="report-text"></pre></details>
+      <div class="actions"><button id="analyze" type="button">交給 AI 分析</button></div>
+    </div>
+  </section>
+</main>
+
+<dialog id="confirm" aria-labelledby="confirm-title">
+  <form method="dialog">
+    <h2 id="confirm-title"></h2>
+    <p id="confirm-text"></p>
+    <div class="actions">
+      <button value="cancel" autofocus>取消</button>
+      <button value="ok" id="confirm-ok" class="danger"></button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>

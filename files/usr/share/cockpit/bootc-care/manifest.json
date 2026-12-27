@@ -1,0 +1,7 @@
+{
+    "version": 1,
+    "requires": { "cockpit": "300" },
+    "menu": {
+        "index": { "label": "系統健康", "order": 1 }
+    }
+}

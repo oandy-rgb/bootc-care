@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# 把映像開成用完就丟的虛擬機，確認開得起來、登入畫面沒有崩潰。
+# 用法：/usr/libexec/bootc-care/boot-test 映像
+# 測不到的：實體顯示卡、睡眠、Wi-Fi，以及 GRUB 和退版（這裡直接載入核心）。
+set -euo pipefail
+image="${1:?用法：$0 映像}"
+here="$(cd "$(dirname "$0")" && pwd)"
+
+inside='
+set -uo pipefail
+export SYSTEMD_PAGER= SYSTEMD_COLORS=0
+state="$(timeout 180 systemctl is-system-running --wait)"
+echo "系統狀態：$state"
+systemctl list-units --failed --no-legend --plain
+case "$state" in running | degraded) ;; *) exit 1 ;; esac
+args=(--logs-only)
+if ! systemctl cat display-manager.service >/dev/null 2>&1; then
+  echo "這個映像沒有登入畫面，只檢查 log"
+elif ! compgen -G "/dev/dri/card*" >/dev/null; then
+  echo "虛擬機沒有顯示裝置，只檢查 log"
+else
+  args=()
+fi
+python3 /tmp/bootc-evidence check-boot "${args[@]}"
+'
+# 用這一份工具檢查，這樣也能測還沒內建它的映像。SSH 有終端機，所以用參數傳，不能用標準輸入。
+tool="$(gzip -c "$here/../../bin/bootc-evidence" | base64 -w0)"
+script="$(printf '%s' "$inside" | base64 -w0)"
+
+if timeout 600 bcvk ephemeral run-ssh "$image" -- \
+  "echo $tool | base64 -d | gunzip >/tmp/bootc-evidence; echo $script | base64 -d >/tmp/check.sh; bash /tmp/check.sh"; then
+  echo "開機測試通過：$image"
+else
+  echo "開機測試沒過，不要切換到這個映像：$image" >&2
+  exit 1
+fi
