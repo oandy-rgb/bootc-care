@@ -9,7 +9,18 @@ here="$(cd "$(dirname "$0")" && pwd)"
 inside='
 set -uo pipefail
 export SYSTEMD_PAGER= SYSTEMD_COLORS=0
-state="$(timeout 180 systemctl is-system-running --wait)"
+# 這段本身也是開機工作之一，不能用 is-system-running --wait，會互相等。
+# 其他工作都不在執行、只剩在等它的，就是開完了。連續 3 次才算，避免剛好在空檔。
+state=starting quiet=0
+for _ in $(seq 180); do
+  if systemctl list-jobs --no-legend | grep running | grep -qv bootc-execute; then quiet=0; else quiet=$((quiet + 1)); fi
+  if [ "$quiet" -ge 3 ]; then
+    state=running
+    systemctl list-units --failed --no-legend | grep -q . && state=degraded
+    break
+  fi
+  sleep 1
+done
 echo "系統狀態：$state"
 systemctl list-units --failed --no-legend --plain
 case "$state" in running | degraded) ;; *) exit 1 ;; esac
@@ -23,12 +34,19 @@ else
 fi
 python3 /tmp/bootc-evidence check-boot "${args[@]}"
 '
-# 用這一份工具檢查，這樣也能測還沒內建它的映像。SSH 有終端機，所以用參數傳，不能用標準輸入。
+# 用這一份工具檢查，這樣也能測還沒內建它的映像。
+# 最後的 || true：指令失敗時 bcvk 不會關掉虛擬機，會空等到逾時。
+# 不用 SSH，因為 Aurora 預設關閉它。跳過第一次開機的 Flatpak 下載，它很久，又全部存在記憶體裡。
 tool="$(gzip -c "$here/../../bin/bootc-evidence" | base64 -w0)"
 script="$(printf '%s' "$inside" | base64 -w0)"
+log="$(mktemp)"
+name="boot-test-$$"
+trap 'rm -f "$log"; podman rm -f -t 1 "$name" >/dev/null 2>&1 || true' EXIT
 
-if timeout 600 bcvk ephemeral run-ssh "$image" -- \
-  "echo $tool | base64 -d | gunzip >/tmp/bootc-evidence; echo $script | base64 -d >/tmp/check.sh; bash /tmp/check.sh"; then
+timeout 600 bcvk ephemeral run --rm --name "$name" --karg systemd.mask=flatpak-preinstall.service --execute \
+  "/bin/bash -c 'echo $tool | base64 -d | gunzip >/tmp/bootc-evidence; echo $script | base64 -d >/tmp/check.sh; bash /tmp/check.sh && echo BOOT-TEST-OK || true'" \
+  "$image" </dev/null 2>&1 | tee "$log" || true
+if grep -q '^BOOT-TEST-OK' "$log"; then
   echo "開機測試通過：$image"
 else
   echo "開機測試沒過，不要切換到這個映像：$image" >&2
